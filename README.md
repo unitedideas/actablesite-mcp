@@ -1,5 +1,7 @@
 # ActableSite MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-unitedideas-actablesite-mcp-f0b9de5d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-unitedideas-actablesite-mcp-f0b9de5d)
+
 A remote, read-only MCP server for public website evidence, AI crawler policy, and explicit Crawler Watch, report, and Practice Radar offer metadata.
 
 ## Tools
